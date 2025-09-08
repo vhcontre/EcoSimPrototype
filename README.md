@@ -1,11 +1,11 @@
-## 💚 **Prototipo de ecosistema sostenible con IA: Paso a paso**
+# 🌿 **Prototipo de ecosistema sostenible con IA: Paso a paso**
 
 ### **Introducción**
 
 Este documento detalla **el proceso que seguimos para crear nuestro prototipo interactivo**, desde la idea inicial hasta el frontend generado, incluyendo prompts y decisiones.
 Nuestro objetivo: mostrar cómo la IA puede **acompañar, no reemplazar**, y cómo un usuario sin conocimientos técnicos puede experimentar con soluciones sostenibles 🌱.
 
-**link: De la idea al impacto: prototipando un futuro sostenible con IA 💚**
+**link: 🌿 De la idea al impacto: prototipando un futuro sostenible con IA y propósito 💚**
 
 > Sugerencia: “Para entender la visión completa y objetivos del proyecto, primero podés leer nuestra publicación principal.”
 
@@ -70,7 +70,7 @@ Probá nuestro prototipo interactivo y explorá los escenarios Urban Growth y Re
 * Transformar la idea en algo tangible.
 * Mostrar que la IA acompaña, **sin reemplazar la creatividad humana**.
 
-![Primer prompt](https://raw.githubusercontent.com/vhcontre/stackedit/refs/heads/main/img/prompt-01.png?token=GHSAT0AAAAAADF3HNXBXTG5HHAX5NUT36DE2FXHRBA)
+![Primer prompt](/misc/prompt-01.png)
 
 <br />
 
@@ -100,7 +100,7 @@ La app preguntó:
 * Estilo claro y colores ecológicos (#0f766e teal y acentos ámbar).
 * Imágenes inline **limpias y contextuales**, sin sobrecargar la vista.
 
-![Segundo prompt](https://raw.githubusercontent.com/vhcontre/stackedit/refs/heads/main/img/prompt-02.png?token=GHSAT0AAAAAADF3HNXAJO3A43P3XPCDXGCY2FXHSPQ)
+![Segundo prompt](/misc/prompt-02.png)
 
 <br />
 
@@ -114,7 +114,7 @@ La app preguntó:
 * **Imágenes inline** de ciudad, solar y viento.
 * Todo **cliente-side**, sin backend activo todavía.
 
-![Tercer prompt](https://raw.githubusercontent.com/vhcontre/stackedit/refs/heads/main/img/prompt-3.png?token=GHSAT0AAAAAADF3HNXAVWHNGSEMPTDCDZU62FXHV5A)
+![Tercer prompt](/misc/prompt-03.png)
 
 <br />
 
@@ -166,7 +166,7 @@ La app preguntó:
 * Probamos el frontend **manualmente**.
 * Reconocemos el prototipo como **intuitivo y accesible para usuarios finales**, listo para demostrar la idea.
 
-![Cuarto prompt](https://raw.githubusercontent.com/vhcontre/stackedit/refs/heads/main/img/prompt-04.png?token=GHSAT0AAAAAADF3HNXA6KZ5YWDKP66JV6OA2FXHWLQ)
+![Cuarto prompt](/misc/prompt-04.png)
 
 <br />
 
@@ -176,7 +176,7 @@ La app preguntó:
 * A pesar de esas interrupciones, el desarrollo del prototipo siguió avanzando de forma ordenada, hasta lograr una versión estable y clara.
 * Al final, se generó un **GIF demostrativo** que sintetiza todo el funcionamiento: escenarios, sliders, KPIs, snapshots y sugerencias.
 
-👉 ![Prototipo](https://raw.githubusercontent.com/vhcontre/stackedit/refs/heads/main/img/pub02-de-la-idea-al-impacto-prototipo.gif?token=GHSAT0AAAAAADF3HNXB3MNKJSSVZLLL5FZI2FXIRLQ)
+👉 ![Prototipo](/misc/futuro-sostenible-con-ia.gif)
 
 
 
