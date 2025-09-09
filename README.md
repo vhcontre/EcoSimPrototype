@@ -5,7 +5,7 @@
 Este documento detalla **el proceso que seguimos para crear nuestro prototipo interactivo**, desde la idea inicial hasta el frontend generado, incluyendo prompts y decisiones.
 Nuestro objetivo: mostrar cómo la IA puede **acompañar, no reemplazar**, y cómo un usuario sin conocimientos técnicos puede experimentar con soluciones sostenibles 🌱.
 
-**link: 🌿 De la idea al impacto: prototipando un futuro sostenible con IA y propósito 💚**
+**🌿 [Simulando decisiones urbanas con IA y propósito](https://www.linkedin.com/pulse/simulando-decisiones-urbanas-con-ia-y-prop%25C3%25B3sito-v%25C3%25ADctor-hugo-contreras-q0nxf)**
 
 > Sugerencia: “Para entender la visión completa y objetivos del proyecto, primero podés leer nuestra publicación principal.”
 
